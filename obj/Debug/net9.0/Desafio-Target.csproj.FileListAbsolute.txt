@@ -1,0 +1,14 @@
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\bin\Debug\net9.0\Desafio-Target.exe
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\bin\Debug\net9.0\Desafio-Target.deps.json
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\bin\Debug\net9.0\Desafio-Target.runtimeconfig.json
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\bin\Debug\net9.0\Desafio-Target.dll
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\bin\Debug\net9.0\Desafio-Target.pdb
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.AssemblyInfoInputs.cache
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.AssemblyInfo.cs
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.csproj.CoreCompileInputs.cache
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.dll
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\refint\Desafio-Target.dll
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.pdb
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\Desafio-Target.genruntimeconfig.cache
+C:\Users\adria_kl42ko7\Desktop\Desafio-Target\obj\Debug\net9.0\ref\Desafio-Target.dll
